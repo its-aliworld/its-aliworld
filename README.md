@@ -1,4 +1,4 @@
-<h4 align="left">Hi 👋! My name is Mohammad Al Qamar and I'm a B.tech CSE(AI&ML)  Student from India</h4>
+<h4 align="left">Hi 👋! My name is Mohammad Ali Qamar and I'm a B.tech CSE(AI&ML)  Student from India</h4>
 
 ###
 
