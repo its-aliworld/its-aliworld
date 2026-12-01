@@ -10,14 +10,16 @@
 <p>Building intelligent applications and scalable backend systems.</p>
 
 <a href="https://www.linkedin.com/in/md-ali-qamar-18425325b/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/its-aliworld">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://x.com/MdAliQamar4">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
 </a>
+<a href="https://leetcode.com/u/Mohd-Ali/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=its-aliworld&label=Profile%20Views&color=0077B6&style=flat" alt="Profile views" />
 
@@ -27,11 +29,9 @@
 
 ## About Me
 
-I am a Computer Science undergraduate specializing in Artificial
-Intelligence and Machine Learning at Galgotias University, India.
+I am a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at Galgotias University, India.
 
-My interests lie at the intersection of artificial intelligence,
-software engineering, and real-world problem solving.
+My interests lie at the intersection of artificial intelligence, software engineering, and real-world problem solving.
 
 - B.Tech CSE (Artificial Intelligence & Machine Learning)
 - Graduating in 2027
@@ -77,23 +77,20 @@ software engineering, and real-world problem solving.
 
 ### TrueLens AI — Deepfake Detection
 
-An AI-powered deepfake detection system designed to identify
-manipulated images using deep learning and computer vision.
+An AI-powered deepfake detection system designed to identify manipulated images using deep learning and computer vision.
 
 - Trained on a dataset of 3,000+ images
 - Achieved 86.22% classification accuracy
 - ROC-AUC score of 0.9387
 - Integrated model inference with a web application
 
-**Tech Stack:** Python, TensorFlow, EfficientNetB0, OpenCV,
-FastAPI, Streamlit
+**Tech Stack:** Python, TensorFlow, EfficientNetB0, OpenCV, FastAPI, Streamlit
 
 ---
 
 ### AnyWear — AI Virtual Try-On
 
-A computer vision-based virtual clothing try-on system
-currently under development.
+A computer vision-based virtual clothing try-on system currently under development.
 
 - Real-time human pose estimation
 - AI-powered garment background removal
@@ -108,8 +105,7 @@ currently under development.
 
 ### Student Attendance Management System
 
-A backend application for managing student attendance
-and storing records in a relational database.
+A backend application for managing student attendance and storing records in a relational database.
 
 **Tech Stack:** Java, Spring Boot, MySQL, Spring Data JPA, Maven
 
@@ -119,8 +115,7 @@ and storing records in a relational database.
 
 ### Employee Management System
 
-A full-stack application for managing employee records
-with authentication and CRUD operations.
+A full-stack application for managing employee records with authentication and CRUD operations.
 
 **Tech Stack:** React, Node.js, Express.js, MySQL, JWT
 
@@ -166,14 +161,21 @@ with authentication and CRUD operations.
 
 ## Let's Connect
 
-I am interested in collaborating on AI/ML, Generative AI,
-Java development and innovative software engineering projects.
-
-- LinkedIn: [Mohammad Ali Qamar](https://www.linkedin.com/in/md-ali-qamar-18425325b/)
-- GitHub: [its-aliworld](https://github.com/its-aliworld)
-- X: [@MdAliQamar4](https://x.com/MdAliQamar4)
+I am interested in collaborating on AI/ML, Generative AI, Java development and innovative software engineering projects.
 
 <div align="center">
+
+<a href="https://www.linkedin.com/in/md-ali-qamar-18425325b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://x.com/MdAliQamar4">
+  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+</a>
+<a href="https://leetcode.com/u/Mohd-Ali/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+
+<br/><br/>
 
 **Always learning. Always building. Always improving.**
 
